@@ -1,0 +1,29 @@
+{
+  "guid": "d102e2a5-8add-4d59-bc06-fd79d3292f90",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Storefrontdoor R",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "storefrontdoorr",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/props/doors/storefrontdoor_r.vmdl",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

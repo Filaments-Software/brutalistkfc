@@ -1,0 +1,29 @@
+{
+  "guid": "cc3b4b87-b086-4a29-ace9-2bf307e6b3c4",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Deadtree",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "deadtree",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/props/misc/deadtree/materials/deadtree.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

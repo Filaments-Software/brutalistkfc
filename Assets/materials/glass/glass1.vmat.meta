@@ -1,0 +1,29 @@
+{
+  "guid": "00000000-0000-0000-70ee-dc6f00000000",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Glass 1",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "glass1",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/glass/glass1.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

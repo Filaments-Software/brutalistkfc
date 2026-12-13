@@ -1,0 +1,29 @@
+{
+  "guid": "00000208-0000-0000-80ed-7c6f00000000",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Kfc Logo",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "kfclogo",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/props/logos/kfc_logo.vmdl",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

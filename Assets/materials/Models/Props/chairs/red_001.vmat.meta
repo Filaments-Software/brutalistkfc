@@ -1,0 +1,29 @@
+{
+  "guid": "ada0d30c-246a-4133-8d52-201fb9156380",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Red 001",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "red001",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/models/props/chairs/red_001.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "guid": "160e3625-49af-492f-b1e5-a825ce4d7f7d",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Kfc Chair",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "kfcchair",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/props/chairs/kfc_chair.vmdl",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

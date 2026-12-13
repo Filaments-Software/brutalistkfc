@@ -1,0 +1,29 @@
+{
+  "guid": "fe10ecd4-9fa8-4e01-9491-bb1f6590f186",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Filing Cabinet Large",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "filingcabinetlarge",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/models/props_jmoe/filing_cabinet_large.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

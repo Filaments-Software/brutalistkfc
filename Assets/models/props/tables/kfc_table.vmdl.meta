@@ -1,0 +1,29 @@
+{
+  "guid": "c5a7c0b5-fc06-473f-b897-49fee1ee7c6b",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Kfc Table",
+      "Type": "model",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "kfctable",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "models/props/tables/kfc_table.vmdl",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

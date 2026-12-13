@@ -1,0 +1,35 @@
+{
+  "guid": "30eb8690-d924-294f-9227-7f90e22eaf7e",
+  "sceneCompileSettings": {
+    "AggregateCost": 32,
+    "MaxChunkSize": 2048
+  },
+  "publish": {
+    "Enabled": true,
+    "ProjectConfig": {
+      "Title": "Brutalist KFC",
+      "Type": "map",
+      "Org": "fss",
+      "OrgTitle": null,
+      "Ident": "brutalistkfc",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": null,
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "scenes/brutalistkfc.scene",
+        "ParentPackage": "fss.bloodsigil",
+        "WorkshopTags": []
+      }
+    },
+    "HammerAutoPackageReferences": null
+  },
+  "WorkshopId": 3831139183
+}

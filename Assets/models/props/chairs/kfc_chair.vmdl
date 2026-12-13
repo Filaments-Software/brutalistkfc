@@ -1,0 +1,305 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc30:version{8c2d7a91-9c42-4bf0-883a-5a3b1762d4f1} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = 
+						[
+							{
+								from = "gray_metal.001.vmat"
+								to = "materials/generic/metal_painted_c.vmat"
+							},
+							{
+								from = "red.001.vmat"
+								to = "materials/models/props/chairs/red_001.vmat"
+							},
+							{
+								from = "white.vmat"
+								to = "materials/models/props/chairs/white.vmat"
+							},
+						]
+						use_global_default = false
+						global_default_material = "materials/default.vmat"
+					},
+				]
+			},
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						filename = "models/props/chairs/kfc_chair.fbx"
+						import_translation = [ 0.0, 0.0, 0.0 ]
+						import_rotation = [ 0.0, 0.0, 0.0 ]
+						import_scale = 1.0
+						align_origin_x_type = "BoundsCenter"
+						align_origin_y_type = "BoundsCenter"
+						align_origin_z_type = "None"
+						parent_bone = ""
+						import_filter = 
+						{
+							exclude_by_default = true
+							exception_list = 
+							[
+								"kfc_chair_smd",
+							]
+						}
+					},
+				]
+			},
+			{
+				_class = "PhysicsShapeList"
+				children = 
+				[
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 8.971908, -8.377332, 8.092862 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 1.373621, 1.388129, 15.926474 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ -9.02809, -8.37733, 8.09286 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 1.373621, 1.388129, 15.926474 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ -9.02809, 10.2, 8.09286 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 1.373621, 1.388129, 15.926474 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 8.97191, 10.2, 8.09286 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 1.373621, 1.388129, 15.926474 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 9.025866, 0.868242, 11.038086 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 0.760427, 17.284691, 0.73052 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ -8.974607, 0.868242, 11.0381 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 0.677407, 17.284691, 0.73052 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 0.00771, 10.165428, 11.0381 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 16.700161, 0.860142, 0.73052 ]
+					},
+					{
+						_class = "PhysicsShapeBox"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						origin = [ 0.006865, 1.324426, 17.804438 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						dimensions = [ 19.348812, 19.974943, 3.633145 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ -9.0, -10.25, 29.0 ]
+						point1 = [ -9.0, -8.471863, 18.839216 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ -8.298197, -10.83566, 32.462162 ]
+						point1 = [ -8.897817, -10.329708, 29.379812 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ -6.416903, -11.45849, 35.32127 ]
+						point1 = [ -8.331899, -10.797316, 32.285496 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ -3.788834, -11.61655, 37.303429 ]
+						point1 = [ -6.6369, -11.391686, 35.207687 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ -0.060964, -11.73167, 38.109341 ]
+						point1 = [ -3.631532, -11.686474, 37.26627 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 3.591065, -11.64471, 37.238365 ]
+						point1 = [ 0.13278, -11.746002, 38.00005 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 6.388245, -11.282043, 35.292702 ]
+						point1 = [ 3.676081, -11.528063, 37.176144 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 8.367468, -10.846251, 32.16507 ]
+						point1 = [ 6.39687, -11.353354, 35.266724 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 9.013852, -10.211182, 28.652124 ]
+						point1 = [ 8.315931, -10.86471, 32.412865 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 8.93777, -8.676043, 18.891972 ]
+						point1 = [ 8.984496, -10.247155, 28.814053 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 1.445482, -8.528763, 18.707058 ]
+						point1 = [ 1.480748, -9.714529, 26.195557 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.871734
+						point0 = [ 2.509426, -10.272775, 29.424513 ]
+						point1 = [ 7.610107, -10.963511, 32.119045 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.871734
+						point0 = [ 1.435656, -9.782909, 26.226589 ]
+						point1 = [ 3.517939, -10.439977, 29.949224 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ 0.000533, -8.481867, 18.72965 ]
+						point1 = [ 0.088597, -11.442945, 37.429825 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.75
+						point0 = [ -1.55452, -8.52876, 18.7071 ]
+						point1 = [ -1.55452, -9.71453, 26.195601 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.871734
+						point0 = [ -2.596103, -10.403032, 29.845964 ]
+						point1 = [ -7.929829, -11.178862, 31.67971 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.871734
+						point0 = [ 1.435656, -9.782909, 26.226589 ]
+						point1 = [ 3.517939, -10.439977, 29.949224 ]
+					},
+					{
+						_class = "PhysicsShapeCylinder"
+						parent_bone = ""
+						surface_prop = "default"
+						collision_tags = "solid"
+						radius = 0.871734
+						point0 = [ -1.288745, -9.772062, 26.304142 ]
+						point1 = [ -3.206465, -10.429152, 30.026741 ]
+					},
+				]
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = ""
+		anim_graph_name = ""
+		base_model_name = ""
+	}
+}

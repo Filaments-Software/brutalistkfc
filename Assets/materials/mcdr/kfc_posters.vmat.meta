@@ -1,0 +1,29 @@
+{
+  "guid": "8ef588ac-c607-4f5f-bb4c-888f5d65f376",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Kfc Posters",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "kfcposters",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/mcdr/kfc_posters.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "guid": "1263516b-888e-4402-906c-f3328a4e8b4f",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Tilefloor 012D",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "tilefloor012d",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/mcdr/tilefloor012d.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

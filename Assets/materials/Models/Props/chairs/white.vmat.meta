@@ -1,0 +1,29 @@
+{
+  "guid": "3b8647a0-bcbf-44ac-9295-e9d9ea81b44f",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "White",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "white",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/models/props/chairs/white.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

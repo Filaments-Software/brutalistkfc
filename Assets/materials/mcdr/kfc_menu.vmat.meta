@@ -1,0 +1,29 @@
+{
+  "guid": "755411c8-571f-4251-a09c-4eb6b622eeb4",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Kfc Menu",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "kfcmenu",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "SingleAssetSource": "materials/mcdr/kfc_menu.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
+}
